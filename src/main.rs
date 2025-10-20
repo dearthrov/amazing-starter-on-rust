@@ -158,10 +158,12 @@ fn main() {
     let server_selected = get_server_choice_and_maybe_change_nick(&mut nick);
     
     if server_selected {
-        println!("Запуск завершен.");
+        std::process::exit(0);
     } else {
         println!("Нажмите Enter для выхода...");
         let mut dummy = String::new();
         io::stdin().read_line(&mut dummy).unwrap();
     }
 }
+
+//updated 20.10.25
